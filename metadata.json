@@ -1,0 +1,5 @@
+{
+  "name": "AI Storyboard Generator",
+  "description": "An application to generate storyboard images from a script using Gemini. It also features a chat bot for creative assistance.",
+  "requestFramePermissions": []
+}
